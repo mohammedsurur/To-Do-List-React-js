@@ -1,0 +1,122 @@
+body{
+    background-color: #ecadec;
+}
+.todo-container {
+    max-width: 400px;
+    background-color: #b30db3;
+    margin: 20px auto;
+    padding: 10px;
+    border: 3px solid #b44cb4;
+    border-radius: 15px;
+    box-shadow: 3 4px 40px rgba(167, 43, 160, 0.1);
+
+
+}
+h1{
+    text-align: center;
+    color: #fcfcfc;
+}
+.input-section{
+    display: flex;    
+    margin-bottom: 10px;
+}
+.btn-clear-all {
+  background-color: red;
+  color: white;
+  padding: 8px 15px;
+  border: 1px solid ;
+  margin-left: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn-clear-all:hover {
+  background-color: darkred;
+}
+.input-field{
+    flex: 1;
+    padding: 8px;
+    margin-right: 10px;
+    border-radius: 10px;
+    border: 1px solid #b44cb4;
+
+}
+.btn-add, .btn-update, .btn-cancel{
+    padding: 8px 8px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: #ca81ca;
+    color: #ffffff;
+    font-size: 20px;
+    margin-left: 1px;
+
+}
+.btn-update{
+    color: #05bd23;
+
+}
+.btn-cancel{
+    color: #ffee02;
+
+}
+.btn-add{
+    color: #2d09f8;
+
+
+}
+.btn-add:hover, .btn-update:hover, .btn-cancel:hover{
+    background-color: #7c077c;
+    border: none;
+    
+}
+.todo-list{
+    list-style: none;
+    padding: 0px;
+}
+.todo-list li{
+    margin: 8px;
+    padding: 4px;
+    border-radius: 10px;
+    border: 1px solid #b44cb4;
+    color:#ffffff ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0px 0px rgba(216, 0, 144, 0.1);
+
+
+}
+.todo-list li.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+.btn-group button{
+    margin-left: 0px;
+    padding: 5px 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: inherit;
+    
+    font-size: 20px;
+    font-weight: 400px;
+
+}
+.btn-edit{
+    color: #05bd23;
+
+}
+.btn-remove{
+    color: #ee0c0c;
+
+}
+.btn-done{
+    color: #2d09f8;
+
+
+}
+.btn-done:hover, .btn-remove:hover, .btn-edit:hover{
+    background-color: #c564c5;
+    border: none;
+   
+}
